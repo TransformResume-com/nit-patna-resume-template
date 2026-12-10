@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-patna-resume-template?ref=github)
 
-![NIT Patna Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-76ea-73c1-8e47-cb143ce4feea/1796801481529.webp)
+![NIT Patna Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595e-76ea-73c1-8e47-cb143ce4feea/1796801481529.webp)
 
 [Download the sample PDF](nit-patna-resume-template.pdf)
 
